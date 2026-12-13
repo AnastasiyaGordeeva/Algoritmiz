@@ -1,0 +1,7 @@
+# Build output and IDE files for this solution
+[Bb]in/
+[Oo]bj/
+.vs/
+*.user
+*.suo
+*.userprefs
